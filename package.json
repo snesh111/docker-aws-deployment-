@@ -1,0 +1,12 @@
+{
+  "name": "rablo-devops-assignment",
+  "version": "1.0.0",
+  "description": "Simple Hello World app for Rablo DevOps assignment",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.22.2"
+  }
+}
